@@ -4,14 +4,15 @@ A co-op 3D raid game for 1 to 4 friends. A living storm steals places from other
 
 ### [Download Raid Night for Windows](https://github.com/Firas443/Raid_Night/releases/latest/download/RaidNight.exe)
 
-It is one file of 219 MB. There is nothing to install: download it and double-click it.
+It is one file of 246 MB. There is nothing to install: download it and double-click it.
 
 ## What is in it
 
-- **Four champions:** Bulwark, Ranger, Stormcaller and Brewer, each with their own way of fighting
-- **Six regions:** the Waking Garden, the Giant's Kitchen, the Midnight Carnival, the Endless Library, the Harbour Above and the Unpainted Edge
-- **Eight bosses**, and different enemies and events in every region
-- **Six ways to play:** Raid, Grand Tour, Boss Rush, Last Stand, Wild Night and Knockout
+- **Eight champions:** Bulwark, Ranger, Stormcaller, Brewer, Wick, Thump, Ace and Stitch, each with their own way of fighting
+- **Team combos:** some pairs of champions can do things together that neither can do alone
+- **Eight regions:** the Waking Garden, the Giant's Kitchen, the Midnight Carnival, the Endless Library, the Harbour Above, the Unpainted Edge, the Midnight Toyshop and the Land of Nod
+- **Fifteen bosses**, a few secrets, and different enemies and events in every region
+- **Seven ways to play:** Raid, Grand Tour, Boss Rush, Last Stand, Wild Night, Knockout, and Every World, where all eight regions are one big island
 
 ## Starting it
 
