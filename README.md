@@ -46,6 +46,8 @@ On the same Wi-Fi this works straight away. From different homes, everyone first
 | `M` / `I` | Map / your champion and items |
 | `Esc` | Pause |
 
+You can change the keys under **Controls** in the main menu or the pause menu.
+
 ## Credits
 
 Made with [Godot Engine](https://godotengine.org) and Blender. The people behind the music, sounds, animations, characters and fonts are in [CREDITS.md](CREDITS.md).
